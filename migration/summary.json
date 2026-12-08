@@ -1,0 +1,29 @@
+[
+  {
+    "site": "olivemountglobalschool_com",
+    "rootUrl": "https://www.olivemountglobalschool.com/",
+    "sitemapCount": 0,
+    "pagesCrawled": 120,
+    "okPages": 116,
+    "mediaFound": 324,
+    "mediaDownloaded": 311
+  },
+  {
+    "site": "olivemountschool_com",
+    "rootUrl": "https://olivemountschool.com/",
+    "sitemapCount": 31,
+    "pagesCrawled": 120,
+    "okPages": 120,
+    "mediaFound": 358,
+    "mediaDownloaded": 355
+  },
+  {
+    "site": "olivemountschool_in",
+    "rootUrl": "https://olivemountschool.in/",
+    "sitemapCount": 0,
+    "pagesCrawled": 3,
+    "okPages": 3,
+    "mediaFound": 29,
+    "mediaDownloaded": 29
+  }
+]

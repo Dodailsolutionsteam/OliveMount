@@ -1,0 +1,895 @@
+{
+  "site": "olivemountschool_in",
+  "rootUrl": "https://olivemountschool.in/",
+  "sitemapCount": 0,
+  "pagesCrawled": 3,
+  "pages": [
+    {
+      "url": "https://olivemountschool.in/",
+      "finalUrl": "https://olivemountschool.in/",
+      "status": 200,
+      "contentType": "text/html",
+      "title": "OLIVEMOUNT SCHOOL | Building Bright Minds",
+      "description": "OLIVEMOUNT SCHOOL – quality education that empowers students with knowledge, values and skills.",
+      "canonical": "",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "OLIVEMOUNT SCHOOL – quality education that empowers students with knowledge, values and skills."
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Building Bright Minds, a Better Tomorrow"
+        },
+        {
+          "tag": "h2",
+          "text": "About OLIVEMOUNT SCHOOL"
+        },
+        {
+          "tag": "h3",
+          "text": "Our Mission"
+        },
+        {
+          "tag": "h4",
+          "text": "Our Mission in Action"
+        },
+        {
+          "tag": "h3",
+          "text": "Our Vision"
+        },
+        {
+          "tag": "h4",
+          "text": "Our Vision in Action"
+        },
+        {
+          "tag": "h3",
+          "text": "Academics"
+        },
+        {
+          "tag": "h4",
+          "text": "Academics in Action"
+        },
+        {
+          "tag": "h2",
+          "text": "World-Class Facilities"
+        },
+        {
+          "tag": "h2",
+          "text": "Student Achievements"
+        },
+        {
+          "tag": "h3",
+          "text": "Academics"
+        },
+        {
+          "tag": "h3",
+          "text": "Sports"
+        },
+        {
+          "tag": "h3",
+          "text": "Arts & Culture"
+        },
+        {
+          "tag": "h3",
+          "text": "Competitions"
+        },
+        {
+          "tag": "h3",
+          "text": "Admissions"
+        },
+        {
+          "tag": "h3",
+          "text": "Careers"
+        },
+        {
+          "tag": "h4",
+          "text": "Quick Links"
+        },
+        {
+          "tag": "h4",
+          "text": "Contact Us"
+        },
+        {
+          "tag": "h4",
+          "text": "Our Location"
+        }
+      ],
+      "links": [
+        "https://olivemountschool.in/mandatory-disclosure.html",
+        "https://maps.app.goo.gl/WAgXR1HqyfJrYNVS6"
+      ],
+      "images": [
+        {
+          "url": "https://olivemountschool.in/images/logo.png",
+          "alt": "OLIVEMOUNT SCHOOL",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://olivemountschool.in/images/about-campus.jpg",
+          "alt": "OLIVEMOUNT SCHOOL campus building",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://olivemountschool.in/images/mission-student.jpg",
+          "alt": "Student writing in his notebook in class",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://olivemountschool.in/images/vision-student.jpg",
+          "alt": "Student raising her hand to answer in class",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://olivemountschool.in/images/academics-students.jpg",
+          "alt": "Two students studying together on a bench",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=500&q=80&auto=format&fit=crop",
+          "alt": "Smart Classrooms",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&q=80&auto=format&fit=crop",
+          "alt": "Computer Labs",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500&q=80&auto=format&fit=crop",
+          "alt": "Library",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=500&q=80&auto=format&fit=crop",
+          "alt": "Sports Facilities",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=500&q=80&auto=format&fit=crop",
+          "alt": "Arts and Music",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=500&q=80&auto=format&fit=crop",
+          "alt": "Transport",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://olivemountschool.in/images/admissions.jpg",
+          "alt": "Two OLIVEMOUNT students at the admissions desk with a counsellor",
+          "sourcePage": "https://olivemountschool.in/"
+        },
+        {
+          "url": "https://olivemountschool.in/images/careers.jpg",
+          "alt": "OLIVEMOUNT staff member interviewing a candidate, with a Build Your Career With Us poster",
+          "sourcePage": "https://olivemountschool.in/"
+        }
+      ],
+      "extraMedia": [],
+      "docs": [],
+      "phones": [
+        "+91 97778 57778"
+      ],
+      "emails": [
+        "you@example.com",
+        "info@olivemountglobalschool.com"
+      ],
+      "jsonLd": [],
+      "text": "Home About Us Academics Facilities Gallery Admissions Careers Mandatory Disclosure Enquire Now ADMISSIONS OPEN 2026–27 Building Bright Minds, a Better Tomorrow Enquire Now Explore Our Campus Communication Confidence Creativity Competency Character Communication Confidence Creativity Competency Character Communication Confidence Creativity Competency Character Communication Confidence Creativity Competency Character 🏫 Our Campus About OLIVEMOUNT SCHOOL Education in India has long been a subject of thoughtful discussion among scholars and visionaries. In the midst of changing systems and growing expectations, one truth remains constant: values must stand at the core of learning. OLIVEMOUNT was founded by a collective of like-minded educators who believed that education should shape not only intelligent minds, but responsible individuals. With a clear and purposeful vision, they came together to build an institution where knowledge is guided by integrity, curiosity is nurtured with care, and values are lived every day. Know More OUR PURPOSE Our Mission We strongly value the collaboration of teachers, parents, administrators, the community, and all associated with us who relentlessly strive in realizing the vision by: Our Mission in Action 🏫 Safe & Caring Creating a safe, caring, and pleasant environment for better learning 💡 Divergent Thinking Providing ample time and room for divergent thinking 🤝 Leadership & Teamwork Providing opportunities for leadership to inculcate empathy and teamwork 📚 Balanced Learning Stimulating a balanced and progressive learning experience 🌱 Right Values Instilling the right values, attitudes, and righteousness in students 🎯 Learning with purpose OUR ASPIRATION Our Vision Our endeavor is not only to empower adaptation to the rapidly changing world, but also to engineer the changes to be good. Every learner at OLIVEMOUNT is moulded as a “GLOBAL CITIZEN” through our 5-C’s approach: Our Vision in Action 💬 Communication Clarity in expression and thought 💪 Confidence Seeing the “I’M POSSIBLE” in “IMPOSSIBLE” 🎨 Creativity Igniting imagination, innovation, aesthetic sense 🧠 Competency Reasoning, logical & critical thinking, applying concepts 🌟 Character Demonstrating trustworthiness, respect, responsibility, fairness, caring and good citizenship OUR CURRICULUM Academics OLIVEMOUNT SCHOOL follows a holistic curriculum designed to make learning joyful, meaningful and future-ready. Academics in Action 🧸 Foundational Stage Focuses on play-based learning, language, numbers, creativity and social development. 🔬 Preparatory Stage Builds strong concepts through hands-on activities, projects and experiential learning. 💻 Middle Stage Develops deeper subject knowledge through experiments, discussions, technology, coding and Artificial Intelligence. 🎓 Secondary Stage Prepares students for higher education, competitive examinations and future careers. Special emphasis is placed on critical thinking, problem-solving, communication and creativity. Arts, music, dance, drama and craft encourage imagination and self-expression. Sports and physical activities promote fitness, teamwork, discipline and leadership. Literary activities such as debates, quizzes, storytelling and writing build confidence and communication skills. Together, academics and co-curricular activities help students become confident, creative, responsible and future-ready individuals. 📚 Holistic Curriculum 🚀 Future-Ready World-Class Facilities A Safe, Modern and Inspiring Campus Smart Classrooms Computer Labs Library Sports Facilities Arts & Music Transport EXCELLENCE Student Achievements Our students continue to excel in academics, sports, arts and various competitions at national and international levels. 🥇 Academics Olympiads, quizzes and scholastic excellence 🏅 Sports Athletics, games and inter-school tournaments 🎖️ Arts & Culture Music, dance, drama and craft showcases 🏆 Competitions Debates, science fairs and national-level events Admissions Open 2026–27 🎓 Nursery – Grade 10 Enquire today ✏️ Admissions Take the first step towards a brighter future. Share your details and our team will get in touch. 📞 Your Name * Child's Name * Email Address * Phone Number * Grade of Interest * Select grade Nursery LKG UKG Grade 1 Grade 2 Grade 3 Grade 4 Grade 5 Grade 6 Grade 7 Grade 8 Grade 9 Grade 10 Submit 💼 Careers Be a part of our passionate team and make a difference in shaping young minds. 📞 Full Name * Email Address * Phone Number * Current Location * Highest Qualification * Position Applying For * Select a position Pre-Primary Teacher (NTT) Primary Teacher (PRT) Trained Graduate Teacher (TGT) Post Graduate Teacher (PGT) Physical Education Teacher Music / Arts Teacher Special Educator Counsellor Administrative Staff Teaching Experience * Submit We're Hiring 🤝 Join Our Team Teaching & non-teaching roles Quick Links Home Admissions About Us Careers Academics Mandatory Disclosure Facilities Contact Us Street Number 1, Nalanda Nagar, Attapur, Hyderabad, Telangana 500048 +91 97778 57778 info@olivemountglobalschool.com Our Location &copy; 2026 OLIVEMOUNT SCHOOL. All Rights Reserved. Privacy Policy | Terms & Conditions | Sitemap",
+      "textLength": 5211,
+      "textHash": "0c111c681a27f365",
+      "linksCount": 2,
+      "internalLinks": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "externalLinks": [
+        "https://maps.app.goo.gl/WAgXR1HqyfJrYNVS6"
+      ]
+    },
+    {
+      "url": "https://olivemountschool.in/mandatory-disclosure.html",
+      "finalUrl": "https://olivemountschool.in/mandatory-disclosure.html",
+      "status": 200,
+      "contentType": "text/html",
+      "title": "Mandatory Disclosure | OLIVEMOUNT SCHOOL",
+      "description": "OLIVEMOUNT SCHOOL – quality education that empowers students with knowledge, values and skills.",
+      "canonical": "",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "OLIVEMOUNT SCHOOL – quality education that empowers students with knowledge, values and skills."
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Mandatory Public Disclosure"
+        },
+        {
+          "tag": "h2",
+          "text": "🏛️ General Information"
+        },
+        {
+          "tag": "h2",
+          "text": "📄 Documents & Information"
+        },
+        {
+          "tag": "h2",
+          "text": "📊 Results & Academics"
+        },
+        {
+          "tag": "h2",
+          "text": "🧑‍🏫 Staff (Teaching)"
+        },
+        {
+          "tag": "h2",
+          "text": "🏢 School Infrastructure"
+        },
+        {
+          "tag": "h4",
+          "text": "Quick Links"
+        },
+        {
+          "tag": "h4",
+          "text": "Contact Us"
+        },
+        {
+          "tag": "h4",
+          "text": "Our Location"
+        }
+      ],
+      "links": [
+        "https://olivemountschool.in/index.html",
+        "https://olivemountschool.in/mandatory-disclosure.html",
+        "https://olivemountschool.in/docs/mandatory-disclosure.pdf",
+        "https://olivemountschool.in/docs/society-registration.pdf",
+        "https://olivemountschool.in/docs/noc.pdf",
+        "https://olivemountschool.in/docs/recognition-certificate.pdf",
+        "https://olivemountschool.in/docs/building.pdf",
+        "https://olivemountschool.in/docs/fire-noc.pdf",
+        "https://olivemountschool.in/docs/self.pdf",
+        "https://olivemountschool.in/docs/water-certificate.pdf",
+        "https://olivemountschool.in/docs/sanitary-certificate.pdf",
+        "https://olivemountschool.in/docs/land-certificate.pdf",
+        "https://olivemountschool.in/docs/built-up-area.pdf",
+        "https://olivemountschool.in/docs/lease-deed.pdf",
+        "https://olivemountschool.in/docs/fee-structure.pdf",
+        "https://olivemountschool.in/docs/academic-calendar.pdf",
+        "https://olivemountschool.in/docs/smc.pdf",
+        "https://olivemountschool.in/docs/pta.pdf",
+        "https://maps.app.goo.gl/WAgXR1HqyfJrYNVS6"
+      ],
+      "images": [
+        {
+          "url": "https://olivemountschool.in/images/logo.png",
+          "alt": "OLIVEMOUNT SCHOOL",
+          "sourcePage": "https://olivemountschool.in/mandatory-disclosure.html"
+        }
+      ],
+      "extraMedia": [],
+      "docs": [
+        "https://olivemountschool.in/docs/mandatory-disclosure.pdf",
+        "https://olivemountschool.in/docs/society-registration.pdf",
+        "https://olivemountschool.in/docs/noc.pdf",
+        "https://olivemountschool.in/docs/recognition-certificate.pdf",
+        "https://olivemountschool.in/docs/building.pdf",
+        "https://olivemountschool.in/docs/fire-noc.pdf",
+        "https://olivemountschool.in/docs/self.pdf",
+        "https://olivemountschool.in/docs/water-certificate.pdf",
+        "https://olivemountschool.in/docs/sanitary-certificate.pdf",
+        "https://olivemountschool.in/docs/land-certificate.pdf",
+        "https://olivemountschool.in/docs/built-up-area.pdf",
+        "https://olivemountschool.in/docs/lease-deed.pdf",
+        "https://olivemountschool.in/docs/fee-structure.pdf",
+        "https://olivemountschool.in/docs/academic-calendar.pdf",
+        "https://olivemountschool.in/docs/smc.pdf",
+        "https://olivemountschool.in/docs/pta.pdf"
+      ],
+      "phones": [
+        "04029887778",
+        "+91 97778 57778"
+      ],
+      "emails": [
+        "info@olivemountglobalschool.com"
+      ],
+      "jsonLd": [],
+      "text": "Home About Us Academics Facilities Gallery Admissions Careers Mandatory Disclosure Enquire Now Home Mandatory Disclosure Mandatory Public Disclosure APPENDIX - IX Save / Print PDF 🏛️ General Information SL NO. INFORMATION DETAILS 1 NAME OF THE SCHOOL OLIVEMOUNT SCHOOL 2 AFFILIATION NO.(IF APPLICABLE) – 3 SCHOOL CODE (IF APPLICABLE) – 4 COMPLETE ADDRESS WITH PIN CODE STREET NO.1, NALANDA NAGAR, UPPERPALLY(V), RAJENDRA NAGAR (M), ATTAPUR, RANGAREDDY, TELANGANA - 500048 5 PRINCIPAL NAME Mrs. MAMIDI JOHN TANUJA 6 PRINCIPAL QUALIFICATION M.A, M.ED 7 SCHOOL EMAIL ID info@olivemountglobalschool.com 8 CONTACT DETAILS (LANDLINE/MOBILE) 04029887778 📄 Documents & Information SL NO. DOCUMENTS/INFORMATION DOCUMENTS 1 Affiliation / Upgradation Letter and Recent Extension of Affiliation – 2 Society / Trust / Company Registration Certificate View 3 No Objection Certificate (NOC) View 4 Recognition Certificate under RTE Act, 2009 View 5 Building Safety Certificate View 6 Fire Safety Certificate View 7 DEO Certificate / Self Certification View 8 Self Declaration Affidavit – 9 Water Certificate View 10 Health and Sanitation Certificate View 11 Land Certificate View 12 Built-Up Certificate View 13 Lease-Deed View 📊 Results & Academics SL NO. DOCUMENTS/INFORMATION DOCUMENTS 1 FEE STRUCTURE OF THE SCHOOL View 2 ANNUAL ACADEMIC CALENDER View 3 LIST OF SCHOOL MANAGEMENT COMMITTEE (SMC) View 4 LIST OF PARENTS TEACHERS ASSOCIATION (PTA) MEMBERS View 5 LAST THREE-YEAR RESULT OF THE BOARD EXAMINATION AS PER APPLICABILITY – 🧑‍🏫 Staff (Teaching) SL NO. INFORMATION DETAILS 1 PRINCIPAL Mrs. MAMIDI JOHN TANUJA 2 TOTAL NO. OF TEACHERS 24 PGT 6 TGT 6 PRT 6 3 TEACHERS SECTION RATIO 1:1.5 4 DETAILS OF SPECIAL EDUCATOR TELAGATHOTI LEENA EVANGELINE 5 DETAILS OF COUNSELLOR AND WELLNESS TEACHER HIMANSHI AGARWAL 🏢 School Infrastructure SL NO. INFORMATION DETAILS 1 TOTAL CAMPUS AREA OF THE SCHOOL (IN SQ MTR) 5870 2 NO. AND SIZE OF THE CLASS ROOMS (IN SQ MTR) 50 & 8175 3 NO. AND SIZE OF LABORATORIES INCLUDING COMPUTER LABS (IN SQ MTR) 7 & 390 4 INTERNET FACILITY YES 5 NO. OF GIRLS TOILETS 44 6 NO. OF BOYS TOILETS 44 7 LINK OF YOUTUBE VIDEO OF THE INSPECTION OF SCHOOL COVERING THE INFRASTRUCTURE OF THE SCHOOL – Quick Links Home Admissions About Us Careers Academics Mandatory Disclosure Facilities Contact Us Street Number 1, Nalanda Nagar, Attapur, Hyderabad, Telangana 500048 +91 97778 57778 info@olivemountglobalschool.com Our Location &copy; 2026 OLIVEMOUNT SCHOOL. All Rights Reserved. Privacy Policy | Terms & Conditions | Sitemap",
+      "textLength": 2537,
+      "textHash": "2d9b27a04c9c2b9d",
+      "linksCount": 19,
+      "internalLinks": [
+        "https://olivemountschool.in/index.html",
+        "https://olivemountschool.in/mandatory-disclosure.html",
+        "https://olivemountschool.in/docs/mandatory-disclosure.pdf",
+        "https://olivemountschool.in/docs/society-registration.pdf",
+        "https://olivemountschool.in/docs/noc.pdf",
+        "https://olivemountschool.in/docs/recognition-certificate.pdf",
+        "https://olivemountschool.in/docs/building.pdf",
+        "https://olivemountschool.in/docs/fire-noc.pdf",
+        "https://olivemountschool.in/docs/self.pdf",
+        "https://olivemountschool.in/docs/water-certificate.pdf",
+        "https://olivemountschool.in/docs/sanitary-certificate.pdf",
+        "https://olivemountschool.in/docs/land-certificate.pdf",
+        "https://olivemountschool.in/docs/built-up-area.pdf",
+        "https://olivemountschool.in/docs/lease-deed.pdf",
+        "https://olivemountschool.in/docs/fee-structure.pdf",
+        "https://olivemountschool.in/docs/academic-calendar.pdf",
+        "https://olivemountschool.in/docs/smc.pdf",
+        "https://olivemountschool.in/docs/pta.pdf"
+      ],
+      "externalLinks": [
+        "https://maps.app.goo.gl/WAgXR1HqyfJrYNVS6"
+      ]
+    },
+    {
+      "url": "https://olivemountschool.in/index.html",
+      "finalUrl": "https://olivemountschool.in/index.html",
+      "status": 200,
+      "contentType": "text/html",
+      "title": "OLIVEMOUNT SCHOOL | Building Bright Minds",
+      "description": "OLIVEMOUNT SCHOOL – quality education that empowers students with knowledge, values and skills.",
+      "canonical": "",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "OLIVEMOUNT SCHOOL – quality education that empowers students with knowledge, values and skills."
+      },
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Building Bright Minds, a Better Tomorrow"
+        },
+        {
+          "tag": "h2",
+          "text": "About OLIVEMOUNT SCHOOL"
+        },
+        {
+          "tag": "h3",
+          "text": "Our Mission"
+        },
+        {
+          "tag": "h4",
+          "text": "Our Mission in Action"
+        },
+        {
+          "tag": "h3",
+          "text": "Our Vision"
+        },
+        {
+          "tag": "h4",
+          "text": "Our Vision in Action"
+        },
+        {
+          "tag": "h3",
+          "text": "Academics"
+        },
+        {
+          "tag": "h4",
+          "text": "Academics in Action"
+        },
+        {
+          "tag": "h2",
+          "text": "World-Class Facilities"
+        },
+        {
+          "tag": "h2",
+          "text": "Student Achievements"
+        },
+        {
+          "tag": "h3",
+          "text": "Academics"
+        },
+        {
+          "tag": "h3",
+          "text": "Sports"
+        },
+        {
+          "tag": "h3",
+          "text": "Arts & Culture"
+        },
+        {
+          "tag": "h3",
+          "text": "Competitions"
+        },
+        {
+          "tag": "h3",
+          "text": "Admissions"
+        },
+        {
+          "tag": "h3",
+          "text": "Careers"
+        },
+        {
+          "tag": "h4",
+          "text": "Quick Links"
+        },
+        {
+          "tag": "h4",
+          "text": "Contact Us"
+        },
+        {
+          "tag": "h4",
+          "text": "Our Location"
+        }
+      ],
+      "links": [
+        "https://olivemountschool.in/mandatory-disclosure.html",
+        "https://maps.app.goo.gl/WAgXR1HqyfJrYNVS6"
+      ],
+      "images": [
+        {
+          "url": "https://olivemountschool.in/images/logo.png",
+          "alt": "OLIVEMOUNT SCHOOL",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://olivemountschool.in/images/about-campus.jpg",
+          "alt": "OLIVEMOUNT SCHOOL campus building",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://olivemountschool.in/images/mission-student.jpg",
+          "alt": "Student writing in his notebook in class",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://olivemountschool.in/images/vision-student.jpg",
+          "alt": "Student raising her hand to answer in class",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://olivemountschool.in/images/academics-students.jpg",
+          "alt": "Two students studying together on a bench",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=500&q=80&auto=format&fit=crop",
+          "alt": "Smart Classrooms",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&q=80&auto=format&fit=crop",
+          "alt": "Computer Labs",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500&q=80&auto=format&fit=crop",
+          "alt": "Library",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=500&q=80&auto=format&fit=crop",
+          "alt": "Sports Facilities",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=500&q=80&auto=format&fit=crop",
+          "alt": "Arts and Music",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=500&q=80&auto=format&fit=crop",
+          "alt": "Transport",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://olivemountschool.in/images/admissions.jpg",
+          "alt": "Two OLIVEMOUNT students at the admissions desk with a counsellor",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        },
+        {
+          "url": "https://olivemountschool.in/images/careers.jpg",
+          "alt": "OLIVEMOUNT staff member interviewing a candidate, with a Build Your Career With Us poster",
+          "sourcePage": "https://olivemountschool.in/index.html"
+        }
+      ],
+      "extraMedia": [],
+      "docs": [],
+      "phones": [
+        "+91 97778 57778"
+      ],
+      "emails": [
+        "you@example.com",
+        "info@olivemountglobalschool.com"
+      ],
+      "jsonLd": [],
+      "text": "Home About Us Academics Facilities Gallery Admissions Careers Mandatory Disclosure Enquire Now ADMISSIONS OPEN 2026–27 Building Bright Minds, a Better Tomorrow Enquire Now Explore Our Campus Communication Confidence Creativity Competency Character Communication Confidence Creativity Competency Character Communication Confidence Creativity Competency Character Communication Confidence Creativity Competency Character 🏫 Our Campus About OLIVEMOUNT SCHOOL Education in India has long been a subject of thoughtful discussion among scholars and visionaries. In the midst of changing systems and growing expectations, one truth remains constant: values must stand at the core of learning. OLIVEMOUNT was founded by a collective of like-minded educators who believed that education should shape not only intelligent minds, but responsible individuals. With a clear and purposeful vision, they came together to build an institution where knowledge is guided by integrity, curiosity is nurtured with care, and values are lived every day. Know More OUR PURPOSE Our Mission We strongly value the collaboration of teachers, parents, administrators, the community, and all associated with us who relentlessly strive in realizing the vision by: Our Mission in Action 🏫 Safe & Caring Creating a safe, caring, and pleasant environment for better learning 💡 Divergent Thinking Providing ample time and room for divergent thinking 🤝 Leadership & Teamwork Providing opportunities for leadership to inculcate empathy and teamwork 📚 Balanced Learning Stimulating a balanced and progressive learning experience 🌱 Right Values Instilling the right values, attitudes, and righteousness in students 🎯 Learning with purpose OUR ASPIRATION Our Vision Our endeavor is not only to empower adaptation to the rapidly changing world, but also to engineer the changes to be good. Every learner at OLIVEMOUNT is moulded as a “GLOBAL CITIZEN” through our 5-C’s approach: Our Vision in Action 💬 Communication Clarity in expression and thought 💪 Confidence Seeing the “I’M POSSIBLE” in “IMPOSSIBLE” 🎨 Creativity Igniting imagination, innovation, aesthetic sense 🧠 Competency Reasoning, logical & critical thinking, applying concepts 🌟 Character Demonstrating trustworthiness, respect, responsibility, fairness, caring and good citizenship OUR CURRICULUM Academics OLIVEMOUNT SCHOOL follows a holistic curriculum designed to make learning joyful, meaningful and future-ready. Academics in Action 🧸 Foundational Stage Focuses on play-based learning, language, numbers, creativity and social development. 🔬 Preparatory Stage Builds strong concepts through hands-on activities, projects and experiential learning. 💻 Middle Stage Develops deeper subject knowledge through experiments, discussions, technology, coding and Artificial Intelligence. 🎓 Secondary Stage Prepares students for higher education, competitive examinations and future careers. Special emphasis is placed on critical thinking, problem-solving, communication and creativity. Arts, music, dance, drama and craft encourage imagination and self-expression. Sports and physical activities promote fitness, teamwork, discipline and leadership. Literary activities such as debates, quizzes, storytelling and writing build confidence and communication skills. Together, academics and co-curricular activities help students become confident, creative, responsible and future-ready individuals. 📚 Holistic Curriculum 🚀 Future-Ready World-Class Facilities A Safe, Modern and Inspiring Campus Smart Classrooms Computer Labs Library Sports Facilities Arts & Music Transport EXCELLENCE Student Achievements Our students continue to excel in academics, sports, arts and various competitions at national and international levels. 🥇 Academics Olympiads, quizzes and scholastic excellence 🏅 Sports Athletics, games and inter-school tournaments 🎖️ Arts & Culture Music, dance, drama and craft showcases 🏆 Competitions Debates, science fairs and national-level events Admissions Open 2026–27 🎓 Nursery – Grade 10 Enquire today ✏️ Admissions Take the first step towards a brighter future. Share your details and our team will get in touch. 📞 Your Name * Child's Name * Email Address * Phone Number * Grade of Interest * Select grade Nursery LKG UKG Grade 1 Grade 2 Grade 3 Grade 4 Grade 5 Grade 6 Grade 7 Grade 8 Grade 9 Grade 10 Submit 💼 Careers Be a part of our passionate team and make a difference in shaping young minds. 📞 Full Name * Email Address * Phone Number * Current Location * Highest Qualification * Position Applying For * Select a position Pre-Primary Teacher (NTT) Primary Teacher (PRT) Trained Graduate Teacher (TGT) Post Graduate Teacher (PGT) Physical Education Teacher Music / Arts Teacher Special Educator Counsellor Administrative Staff Teaching Experience * Submit We're Hiring 🤝 Join Our Team Teaching & non-teaching roles Quick Links Home Admissions About Us Careers Academics Mandatory Disclosure Facilities Contact Us Street Number 1, Nalanda Nagar, Attapur, Hyderabad, Telangana 500048 +91 97778 57778 info@olivemountglobalschool.com Our Location &copy; 2026 OLIVEMOUNT SCHOOL. All Rights Reserved. Privacy Policy | Terms & Conditions | Sitemap",
+      "textLength": 5211,
+      "textHash": "0c111c681a27f365",
+      "linksCount": 2,
+      "internalLinks": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "externalLinks": [
+        "https://maps.app.goo.gl/WAgXR1HqyfJrYNVS6"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "url": "https://olivemountschool.in/images/logo.png",
+      "kind": "image",
+      "alts": [
+        "OLIVEMOUNT SCHOOL"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/mandatory-disclosure.html",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/png",
+      "bytes": 90862,
+      "localPath": "/media/migrated/olivemountschool_in/images/logo_56cab26d.png"
+    },
+    {
+      "url": "https://olivemountschool.in/images/about-campus.jpg",
+      "kind": "image",
+      "alts": [
+        "OLIVEMOUNT SCHOOL campus building"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/jpeg",
+      "bytes": 334179,
+      "localPath": "/media/migrated/olivemountschool_in/images/about-campus_b2534d29.jpg"
+    },
+    {
+      "url": "https://olivemountschool.in/images/mission-student.jpg",
+      "kind": "image",
+      "alts": [
+        "Student writing in his notebook in class"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/jpeg",
+      "bytes": 144112,
+      "localPath": "/media/migrated/olivemountschool_in/images/mission-student_8668f097.jpg"
+    },
+    {
+      "url": "https://olivemountschool.in/images/vision-student.jpg",
+      "kind": "image",
+      "alts": [
+        "Student raising her hand to answer in class"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/jpeg",
+      "bytes": 151972,
+      "localPath": "/media/migrated/olivemountschool_in/images/vision-student_ce190cd3.jpg"
+    },
+    {
+      "url": "https://olivemountschool.in/images/academics-students.jpg",
+      "kind": "image",
+      "alts": [
+        "Two students studying together on a bench"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/jpeg",
+      "bytes": 214615,
+      "localPath": "/media/migrated/olivemountschool_in/images/academics-students_98a6b152.jpg"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=500&q=80&auto=format&fit=crop",
+      "kind": "image",
+      "alts": [
+        "Smart Classrooms"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/avif",
+      "bytes": 21646,
+      "localPath": "/media/migrated/olivemountschool_in/images/photo-1580582932707-520aed937b7b_85921a33"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500&q=80&auto=format&fit=crop",
+      "kind": "image",
+      "alts": [
+        "Computer Labs"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/avif",
+      "bytes": 26421,
+      "localPath": "/media/migrated/olivemountschool_in/images/photo-1522202176988-66273c2fd55f_3020064b"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=500&q=80&auto=format&fit=crop",
+      "kind": "image",
+      "alts": [
+        "Library"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/avif",
+      "bytes": 21648,
+      "localPath": "/media/migrated/olivemountschool_in/images/photo-1481627834876-b7833e8f5570_e617e88d"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=500&q=80&auto=format&fit=crop",
+      "kind": "image",
+      "alts": [
+        "Sports Facilities"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/avif",
+      "bytes": 25181,
+      "localPath": "/media/migrated/olivemountschool_in/images/photo-1574629810360-7efbbe195018_da8e59ff"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=500&q=80&auto=format&fit=crop",
+      "kind": "image",
+      "alts": [
+        "Arts and Music"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/avif",
+      "bytes": 28085,
+      "localPath": "/media/migrated/olivemountschool_in/images/photo-1514320291840-2e0a9bf2a9ae_a72a742a"
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=500&q=80&auto=format&fit=crop",
+      "kind": "image",
+      "alts": [
+        "Transport"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/avif",
+      "bytes": 31982,
+      "localPath": "/media/migrated/olivemountschool_in/images/photo-1557223562-6c77ef16210f_f20a9b92"
+    },
+    {
+      "url": "https://olivemountschool.in/images/admissions.jpg",
+      "kind": "image",
+      "alts": [
+        "Two OLIVEMOUNT students at the admissions desk with a counsellor"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/jpeg",
+      "bytes": 246216,
+      "localPath": "/media/migrated/olivemountschool_in/images/admissions_7412bb0b.jpg"
+    },
+    {
+      "url": "https://olivemountschool.in/images/careers.jpg",
+      "kind": "image",
+      "alts": [
+        "OLIVEMOUNT staff member interviewing a candidate, with a Build Your Career With Us poster"
+      ],
+      "pages": [
+        "https://olivemountschool.in/",
+        "https://olivemountschool.in/index.html"
+      ],
+      "downloaded": true,
+      "contentType": "image/jpeg",
+      "bytes": 172368,
+      "localPath": "/media/migrated/olivemountschool_in/images/careers_418cc732.jpg"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/mandatory-disclosure.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 121798,
+      "localPath": "/media/migrated/olivemountschool_in/docs/mandatory-disclosure_4af14b37.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/society-registration.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 9157830,
+      "localPath": "/media/migrated/olivemountschool_in/docs/society-registration_5a851a87.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/noc.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 1287979,
+      "localPath": "/media/migrated/olivemountschool_in/docs/noc_0064004c.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/recognition-certificate.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 5400251,
+      "localPath": "/media/migrated/olivemountschool_in/docs/recognition-certificate_2b863ec9.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/building.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 1182337,
+      "localPath": "/media/migrated/olivemountschool_in/docs/building_55d3e4a4.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/fire-noc.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 19030237,
+      "localPath": "/media/migrated/olivemountschool_in/docs/fire-noc_e25e4727.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/self.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 1356482,
+      "localPath": "/media/migrated/olivemountschool_in/docs/self_0125230f.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/water-certificate.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 2457504,
+      "localPath": "/media/migrated/olivemountschool_in/docs/water-certificate_b0b93a1c.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/sanitary-certificate.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 1333890,
+      "localPath": "/media/migrated/olivemountschool_in/docs/sanitary-certificate_c6893d95.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/land-certificate.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 1314277,
+      "localPath": "/media/migrated/olivemountschool_in/docs/land-certificate_c0553e99.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/built-up-area.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 2003769,
+      "localPath": "/media/migrated/olivemountschool_in/docs/built-up-area_ee8e5d65.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/lease-deed.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 16267450,
+      "localPath": "/media/migrated/olivemountschool_in/docs/lease-deed_0f800901.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/fee-structure.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 1140178,
+      "localPath": "/media/migrated/olivemountschool_in/docs/fee-structure_5e82b612.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/academic-calendar.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 6132234,
+      "localPath": "/media/migrated/olivemountschool_in/docs/academic-calendar_c5a03956.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/smc.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 1268368,
+      "localPath": "/media/migrated/olivemountschool_in/docs/smc_f0d5a04d.pdf"
+    },
+    {
+      "url": "https://olivemountschool.in/docs/pta.pdf",
+      "kind": "document",
+      "alts": [],
+      "pages": [
+        "https://olivemountschool.in/mandatory-disclosure.html"
+      ],
+      "downloaded": true,
+      "contentType": "application/pdf",
+      "bytes": 1269932,
+      "localPath": "/media/migrated/olivemountschool_in/docs/pta_d3a1f234.pdf"
+    }
+  ]
+}

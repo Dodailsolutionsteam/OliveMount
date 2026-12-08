@@ -1,0 +1,2276 @@
+{
+  "olivemountglobalschool_com": {
+    "rootUrl": "https://www.olivemountglobalschool.com/",
+    "totalCrawled": 120,
+    "okPagesCount": 116,
+    "brokenPages": [
+      {
+        "url": "https://olivemountglobalschool.com/cd/admission-procedure",
+        "status": 404
+      },
+      {
+        "url": "https://www.olivemountglobalschool.com/login.html",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/login.html",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/updates/login.html",
+        "status": 500
+      }
+    ],
+    "phones": [
+      "7998877669",
+      "040-29701555",
+      "040-29701666",
+      "9502606860"
+    ],
+    "emails": [
+      "info@olivemountglobalschool.com",
+      "seema.sharma@olivemountglobalschool.com",
+      "azher.sultana@gmail.com",
+      "joy.padayatty@olivemountglobalschool.com",
+      "ansha.hiba@olivemountglobalschool.com",
+      "hema.p@olivemountglobalschool.com",
+      "ANITHA.T@OLIVEMOUNTGLOBALSCHOOL.COM",
+      "nusrath.f@olivemountglobalschool.com",
+      "swapna.b@olivemountglobalschool.com",
+      "pooja.agarwal@olivemountglobalschool.com",
+      "dimple.singh@olivemountglobalschool.com",
+      "web@website.com",
+      "admin@olivemountglobalschool.com",
+      "sameen.k@olivemountglobalschool.com",
+      "madhavi.m@olivemountglobalschool.com",
+      "jaya.t@olivemountglobalschool.com",
+      "saritha.v@olivemountglobalschool.com",
+      "radhika.s@olivemountglobalschool.com",
+      "prashanthi.m@olivemountglobalschool.com",
+      "anusha.shinde@olivemountglobalschool.com"
+    ],
+    "docs": [
+      "https://olivemountglobalschool.com/images/documents/Mandatory-Disclosure-Details-_-SARAS-7.pdf",
+      "https://olivemountglobalschool.com/images/documents/SELF-CERTIFICATION.pdf",
+      "https://olivemountglobalschool.com/images/documents/2026-27-Fee.pdf",
+      "https://olivemountglobalschool.com/images/documents/Fire-NOC-2026-27.pdf",
+      "https://olivemountglobalschool.com/images/documents/NOC_c_6.pdf",
+      "https://olivemountglobalschool.com/images/documents/PP---VIII.pdf",
+      "https://olivemountglobalschool.com/images/documents/pta2026-27.pdf",
+      "https://olivemountglobalschool.com/images/documents/Sanitary-2026-27.pdf",
+      "https://olivemountglobalschool.com/images/documents/smc2026-27.pdf",
+      "https://olivemountglobalschool.com/images/documents/Society_c_11.pdf",
+      "https://olivemountglobalschool.com/images/documents/Building-Safety-Certificate.pdf",
+      "https://olivemountglobalschool.com/images/documents/Infra-Structure-2023-24.pdf",
+      "https://olivemountglobalschool.com/images/documents/CBSE_Affiliation_I_-_XII_c_21.pdf",
+      "https://olivemountglobalschool.com/images/documents/APRIL-26_merged.pdf",
+      "https://olivemountglobalschool.com/images/documents/posco.pdf",
+      "https://olivemountglobalschool.com/images/documents/2026-27-Land-Certificate-.pdf",
+      "https://olivemountglobalschool.com/images/documents/anti.pdf",
+      "https://olivemountglobalschool.com/images/documents/Water-Lab-Report-2026-27.pdf",
+      "https://olivemountglobalschool.com/images/documents/Architech.pdf",
+      "https://olivemountglobalschool.com/images/documents/MANDATORY_PUBLIC_DISCLOSURE_c_32.pdf",
+      "https://olivemountglobalschool.com/images/documents/FEE-STRUCTURE-2023-24.pdf",
+      "https://olivemountglobalschool.com/images/documents/FIRE-SAFETY-CERTIFICATE.pdf",
+      "https://olivemountglobalschool.com/images/documents/PP-to-VIII-RECOGNITION.pdf",
+      "https://olivemountglobalschool.com/images/documents/PTA_c_8.pdf",
+      "https://olivemountglobalschool.com/images/documents/SANITARY-CERTIFICATE.pdf",
+      "https://olivemountglobalschool.com/images/documents/SMC_c_10.pdf",
+      "https://olivemountglobalschool.com/images/documents/Structural___sound_c_12.pdf",
+      "https://olivemountglobalschool.com/images/documents/SCHOOL_INFRASTRUCTURE_c_18.pdf",
+      "https://olivemountglobalschool.com/images/documents/POSCO_ACT_c_25.pdf",
+      "https://olivemountglobalschool.com/images/documents/LAND-CERTIFICATE.pdf",
+      "https://olivemountglobalschool.com/images/documents/GRIEVANCE_ACT_c_26.pdf"
+    ],
+    "downloadedDocs": [
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/Mandatory-Disclosure-Details-_-SARAS-7.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/Mandatory-Disclosure-Details-_-SARAS-7_c3ab4648.pdf",
+        "bytes": 270745
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/SELF-CERTIFICATION.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/SELF-CERTIFICATION_80782a61.pdf",
+        "bytes": 270174
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/2026-27-Fee.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/2026-27-Fee_cb7a9743.pdf",
+        "bytes": 143344
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/Fire-NOC-2026-27.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/Fire-NOC-2026-27_308ac594.pdf",
+        "bytes": 534828
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/NOC_c_6.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/NOC_c_6_b1f4a2a1.pdf",
+        "bytes": 751701
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/PP---VIII.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/PP---VIII_d86da3b5.pdf",
+        "bytes": 2684478
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/pta2026-27.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/pta2026-27_2a967d3e.pdf",
+        "bytes": 151056
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/Sanitary-2026-27.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/Sanitary-2026-27_c6daf4cf.pdf",
+        "bytes": 121638
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/smc2026-27.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/smc2026-27_8ede5bc4.pdf",
+        "bytes": 185008
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/Society_c_11.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/Society_c_11_624c0214.pdf",
+        "bytes": 3732327
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/Building-Safety-Certificate.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/Building-Safety-Certificate_6846ac80.pdf",
+        "bytes": 123296
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/Infra-Structure-2023-24.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/Infra-Structure-2023-24_26bea9e5.pdf",
+        "bytes": 200166
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/CBSE_Affiliation_I_-_XII_c_21.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/CBSE_Affiliation_I_-_XII_c_21_636e3b63.pdf",
+        "bytes": 1409220
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/APRIL-26_merged.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/APRIL-26_merged_db79e879.pdf",
+        "bytes": 2586939
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/posco.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/posco_2c26b096.pdf",
+        "bytes": 176446
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/2026-27-Land-Certificate-.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/2026-27-Land-Certificate-_03c8337d.pdf",
+        "bytes": 235748
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/anti.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/anti_cbd21052.pdf",
+        "bytes": 179793
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/Water-Lab-Report-2026-27.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/Water-Lab-Report-2026-27_d410f2ce.pdf",
+        "bytes": 359569
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/Architech.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/Architech_d166635f.pdf",
+        "bytes": 277045
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/MANDATORY_PUBLIC_DISCLOSURE_c_32.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/MANDATORY_PUBLIC_DISCLOSURE_c_32_dd370e28.pdf",
+        "bytes": 91482
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/FIRE-SAFETY-CERTIFICATE.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/FIRE-SAFETY-CERTIFICATE_daf109fc.pdf",
+        "bytes": 534828
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/PP-to-VIII-RECOGNITION.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/PP-to-VIII-RECOGNITION_f4df28b8.pdf",
+        "bytes": 1164941
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/SANITARY-CERTIFICATE.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/SANITARY-CERTIFICATE_3fb24c44.pdf",
+        "bytes": 128614
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/LAND-CERTIFICATE.pdf",
+        "localPath": "/media/migrated/olivemountglobalschool_com/docs/LAND-CERTIFICATE_3f7a0f81.pdf",
+        "bytes": 143282
+      }
+    ],
+    "failedMedia": [
+      {
+        "url": "https://olivemountglobalschool.com/assets/images/team/imga1.jpg",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/assets/images/team/imga2.jpg",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/assets/images/team/imga3.jpg",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/FEE-STRUCTURE-2023-24.pdf",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/PTA_c_8.pdf",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/SMC_c_10.pdf",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/Structural___sound_c_12.pdf",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/SCHOOL_INFRASTRUCTURE_c_18.pdf",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/POSCO_ACT_c_25.pdf",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/images/documents/GRIEVANCE_ACT_c_26.pdf",
+        "status": 404
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/assets/images/instructor/single/icon/01.png",
+        "reason": "html-response"
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/assets/images/instructor/single/icon/02.png",
+        "reason": "html-response"
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/assets/images/instructor/single/icon/03.png",
+        "reason": "html-response"
+      }
+    ],
+    "duplicateTextGroups": [
+      {
+        "hash": "33a8e30ce991b77c",
+        "urls": [
+          "https://www.olivemountglobalschool.com/",
+          "https://olivemountglobalschool.com/index"
+        ]
+      },
+      {
+        "hash": "bc8e3a4bfe9aef60",
+        "urls": [
+          "https://olivemountglobalschool.com/facilities",
+          "https://www.olivemountglobalschool.com/facilities"
+        ]
+      },
+      {
+        "hash": "391ad5517b26ff3a",
+        "urls": [
+          "https://olivemountglobalschool.com/faculty",
+          "https://www.olivemountglobalschool.com/faculty"
+        ]
+      },
+      {
+        "hash": "f75396eb79e96b16",
+        "urls": [
+          "https://olivemountglobalschool.com/careers",
+          "https://www.olivemountglobalschool.com/careers"
+        ]
+      },
+      {
+        "hash": "6b6855d0a2cead15",
+        "urls": [
+          "https://olivemountglobalschool.com/faculty/Swati_Sharma",
+          "https://olivemountglobalschool.com/faculty/SWATI_SHARMA"
+        ]
+      }
+    ],
+    "pagesSample": [
+      {
+        "url": "https://www.olivemountglobalschool.com/",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Careers | Assistant Teachers",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 4981,
+        "imgCount": 42,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/admission-enquiry",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Admission Enquiry",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1792,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/updates/Lorem_Ipsum_is_simply_dummy_text_of_the_printing_and_typesetting_industry",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3240,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilities",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3323,
+        "imgCount": 17,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/updates/Building_a_brighter_future_with_modern_facilities",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1621,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/updates/Admission_Procedure_-_Where_your_future_starts",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1618,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/index",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 4981,
+        "imgCount": 42,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/our-story",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Our story",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3660,
+        "imgCount": 15,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/our-team",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Our Team",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 5264,
+        "imgCount": 10,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/vision-and-mission",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Vision And Mission",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 4349,
+        "imgCount": 16,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/principals-message",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Principal's Message",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3553,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/awards-and-achievement",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Awards And Achievement",
+        "description": "Olivemount Global Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1688,
+        "imgCount": 9,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faqs",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Frequently Asked Questions",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 7723,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/transfer-certificate",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Transfer Certificate",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1705,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/certificates",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Certificates",
+        "description": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Certificates",
+        "h1": [],
+        "textLen": 1741,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/public-disclosure",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Public Disclosure",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 4838,
+        "imgCount": 20,
+        "docCount": 31
+      },
+      {
+        "url": "https://olivemountglobalschool.com/feedback",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 4240,
+        "imgCount": 7,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/blogs",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Blogs",
+        "description": "OLIVEMOUNT GLOBAL SCHOOL is One of The Best CBSE School in Attapur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2134,
+        "imgCount": 13,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/curriculum-and-activities",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Curriculum and Activities",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 7570,
+        "imgCount": 10,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Faculty",
+        "description": "Olivemount GlobalSchool is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 8496,
+        "imgCount": 176,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/admission-procedure",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Admission Procedure",
+        "description": "OLIVEMOUNT GLOBAL SCHOOL is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2876,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/gallery",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Gallery",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1643,
+        "imgCount": 10,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/careers",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Careers",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2130,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/news-events",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | News & Events",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1753,
+        "imgCount": 12,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/contact",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Contact",
+        "description": "OLIVEMOUNT GLOBAL SCHOOL is One of The Best CBSE School in Attapur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2117,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/videos",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Videos",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1570,
+        "imgCount": 7,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/media",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Media",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1569,
+        "imgCount": 6,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Library",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Library",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2362,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Maths_Lab",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Maths Lab",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2138,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Computer_Lab",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Computer Lab",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2278,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Art___Craft",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Art & Craft",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2115,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Music_Studio",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Music Studio",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2273,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Science_lab",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Science lab",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2223,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://www.olivemountglobalschool.com/facilities",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3323,
+        "imgCount": 17,
+        "docCount": 0
+      },
+      {
+        "url": "https://www.olivemountglobalschool.com/careers",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Careers",
+        "description": "Olivemount Global School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2130,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://www.olivemountglobalschool.com/faculty",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT SCHOOL | Faculty",
+        "description": "Olivemount GlobalSchool is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 8496,
+        "imgCount": 176,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/blogs/Me_and_Mom",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | News & Events | ME and MOM",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3672,
+        "imgCount": 18,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/blogs/Youth_Ideathon_2023",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2754,
+        "imgCount": 20,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/blogs/BEST_SHOOTER",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2216,
+        "imgCount": 13,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/news-events/2025-2026/August-49/INVESTITURE_CEREMONY_2025%E2%80%9326",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3785,
+        "imgCount": 28,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/news-events/2024-2025/ARPIL-24-25/Galaxy_Strikers_Space_Club_at_OLIVEMOUNT",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | News & Events | Galaxy Strikers Space Club at OLIVEMOUNT!",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3533,
+        "imgCount": 38,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/news-events/2024-2025/February-44/Inspiring_Minds:_A_Guest_Lecture_by_Senior_Scientist_from_ISRO",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | News & Events | Inspiring Minds: A Guest Lecture by Senior Scientist from ISRO!",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3186,
+        "imgCount": 32,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/help-center",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 5238,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/acknowledgment",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 5247,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/terms-of-use",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1604,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/privacy-policy",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1608,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/contact-support",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1610,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Digital_Content",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Digital Content",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2093,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Dance_Studio",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Dance Studio",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2149,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Indoor_Games",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Indoor Games",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2656,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Transport",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Transport",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2120,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Outdoor_Games",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Outdoor Games",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2579,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Health_and_Hygiene",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Health and Hygiene",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2176,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/facilitydetails/Security",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Facilities | Security",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2075,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Seema_Sharma",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Seema Sharma",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2215,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/AZHER_SULTANA",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | AZHER SULTANA",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1816,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Padayatty_Vareed_Joy",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Padayatty Vareed Joy",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1832,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Ansha_Hiba_K_M",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Ansha Hiba K M",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1829,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/awards-and-achievement/2025-26",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1649,
+        "imgCount": 5,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/awards-and-achievement/2023-24",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1848,
+        "imgCount": 9,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/awards-and-achievement/2024-25",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3613,
+        "imgCount": 33,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/awards-and-achievement/2022-23",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1633,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/awards-and-achievement/2021-22",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1633,
+        "imgCount": 4,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/blogs/Grade_X_students_in_the_CBSE_Board_Examination_2025",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3013,
+        "imgCount": 30,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/blogs/Edison_-_you_are_a_genius",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | News & Events | Edison - you are a genius!!",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 4369,
+        "imgCount": 13,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/blogs/INVESTITURE_CEREMONY_2023-24",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3614,
+        "imgCount": 16,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/blogs/OLIVIANS_excelled_in_the_Vidyarthi_Vigyan_Manthan__VVM_2023-24",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 3068,
+        "imgCount": 15,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/blogs/Run_For_Unity_at_OLIVEMOUNT",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 2487,
+        "imgCount": 23,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/blogs/VanMahotsav_at_Olivemount_Global_School",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1885,
+        "imgCount": 15,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/P_Hemalatha",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | P Hemalatha",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1810,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Thanam_Anitha_Mary",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Thanam Anitha Mary",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1866,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Nusrath_Fatima",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Nusrath Fatima",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1799,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Shazia_Jabeen",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Shazia Jabeen",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1749,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Kalpana_Duvvuri",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Kalpana Duvvuri",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1751,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Raheema_Begum",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Raheema Begum",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1749,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/SWAPNA_CHAITANYA_BALABADRAPATRUNI",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | SWAPNA CHAITANYA BALABADRAPATRUNI",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1817,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Amulya_Nimmakuri",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Amulya Nimmakuri",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1752,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Sonia_Sharma",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Sonia Sharma",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1748,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Sheela_Rani_Palaparthy",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Sheela Rani Palaparthy",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1758,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Nakshendra_Sonthalia",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Nakshendra Sonthalia",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1756,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Shabana_Jiwani",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Shabana Jiwani",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1750,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Keerti_Agarwal",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Keerti Agarwal",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1750,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/POOJA_AGARWAL",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | POOJA AGARWAL",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1804,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/DIMPLE_SINGH",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | DIMPLE SINGH",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1811,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Sheetal_Balyan",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Sheetal Balyan",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1773,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/G_Priyadarshini",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | G Priyadarshini",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1775,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/FARAH_FATIMA",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | FARAH FATIMA",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1792,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/SAMEEN_KEHKASHAN",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | SAMEEN KEHKASHAN",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1819,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Daisy_Jairaj",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Daisy Jairaj",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1760,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Rashmi_Nowlakha",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Rashmi Nowlakha",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1751,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/B_Naga_Shashi",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | B Naga Shashi",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1749,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Subina_A_K",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Subina A K",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1746,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Saleha_Tabassum",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Saleha Tabassum",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1751,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Namita_Lal",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Namita Lal",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1746,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Swati_Sharma",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Swati Sharma",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1748,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/SWATI_SHARMA",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Swati Sharma",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1748,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Carol_Vanitha_Ciga",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Carol Vanitha Ciga",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1767,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Vijaya_Kumari_Medapati",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Vijaya Kumari Medapati",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1758,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Priyanka_Reddy_Lingareddy",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Priyanka Reddy Lingareddy",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1761,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Madhavi_Malingappa_Gari",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Madhavi Malingappa Gari",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1808,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/MIRYALA_LAXMIN_NARAYANA",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | MIRYALA LAXMIN NARAYANA",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1827,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Jaya_Swapna_T",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Jaya Swapna T",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1795,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/SARITHA_VEMPATY",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | SARITHA VEMPATY",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1823,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Jayanthi_Gopisety",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Jayanthi Gopisety",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1808,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Srikanth_Maddali",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Srikanth Maddali",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1752,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Rupam_Rai",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Rupam Rai",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1745,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/K_Sumalatha",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | K Sumalatha",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1768,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Preethika_Thakur",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Preethika Thakur",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1752,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/RADHIKA_SHARMA",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | RADHIKA SHARMA",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1803,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/M_B_Prashanthi",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | M B Prashanthi",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1829,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Priya_Kannan",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Priya Kannan",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1771,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Kalyani_Yarra",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Kalyani Yarra",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1793,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Anusha_Shinde",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Anusha Shinde",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1801,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Manjulatha_H",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Manjulatha H",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1748,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/Hymavathi_Tallapudi",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | Hymavathi Tallapudi",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1784,
+        "imgCount": 8,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountglobalschool.com/faculty/SANA_FATIMA",
+        "title": "Best CBSE School in Attapur, Hyderabad | OLIVEMOUNT GLOBAL SCHOOL | Faculty | SANA FATIMA",
+        "description": "Olivemount GLOBAL School is One of The Best CBSE School in Attarpur, Hyderabad. Excellent Care & Education For Pre-Primary to Mid-School Students",
+        "h1": [],
+        "textLen": 1821,
+        "imgCount": 8,
+        "docCount": 0
+      }
+    ]
+  },
+  "olivemountschool_com": {
+    "rootUrl": "https://olivemountschool.com/",
+    "totalCrawled": 120,
+    "okPagesCount": 60,
+    "brokenPages": [],
+    "phones": [
+      "97778 57778",
+      "+91 97778 57778"
+    ],
+    "emails": [
+      "info@olivemountglobalschool.com"
+    ],
+    "docs": [],
+    "downloadedDocs": [],
+    "failedMedia": [
+      {
+        "url": "https://srividyaviharschool.xtrememarketer.com/wp-content/uploads/2025/09/home-page-hero-section-image-K.W-scaled-1.webp",
+        "status": 404
+      },
+      {
+        "url": "https://srividyaviharschool.xtrememarketer.com/wp-content/uploads/2025/09/image-77.png",
+        "status": 404
+      },
+      {
+        "url": "http://localhost/srividya/wp-content/uploads/2025/09/Placeholder.png",
+        "reason": "fetch failed"
+      }
+    ],
+    "duplicateTextGroups": [
+      {
+        "hash": "75bc78e07488f0db",
+        "urls": [
+          "https://olivemountschool.com/",
+          "https://olivemountschool.com/?school_id=",
+          "http://www.olivemountschool.com/"
+        ]
+      },
+      {
+        "hash": "079f44653162e013",
+        "urls": [
+          "https://olivemountschool.com/hello-world/",
+          "https://olivemountschool.com/hello-world/?school_id="
+        ]
+      },
+      {
+        "hash": "7d3a76bfaa1bde3c",
+        "urls": [
+          "https://olivemountschool.com/curriculum/",
+          "https://olivemountschool.com/curriculum/?school_id="
+        ]
+      },
+      {
+        "hash": "0818c8fed457d47a",
+        "urls": [
+          "https://olivemountschool.com/admissions/",
+          "https://olivemountschool.com/admissions/?school_id="
+        ]
+      },
+      {
+        "hash": "1b9c0155f042ff5e",
+        "urls": [
+          "https://olivemountschool.com/contact/",
+          "https://olivemountschool.com/contact/?school_id="
+        ]
+      },
+      {
+        "hash": "83f9b5659aff7808",
+        "urls": [
+          "https://olivemountschool.com/about-us/",
+          "https://olivemountschool.com/franchise/",
+          "https://olivemountschool.com/center-locator/",
+          "https://olivemountschool.com/home-2/",
+          "https://olivemountschool.com/about-us/?school_id=",
+          "https://olivemountschool.com/franchise/?school_id=",
+          "https://olivemountschool.com/center-locator/?school_id="
+        ]
+      },
+      {
+        "hash": "a36a22f0e3d82b03",
+        "urls": [
+          "https://olivemountschool.com/home/",
+          "https://olivemountschool.com/home/?school_id="
+        ]
+      },
+      {
+        "hash": "aaf338c788c9d7d6",
+        "urls": [
+          "https://olivemountschool.com/our-story/",
+          "https://olivemountschool.com/our-story/?school_id="
+        ]
+      },
+      {
+        "hash": "ebd1b14da7a84610",
+        "urls": [
+          "https://olivemountschool.com/our-team/",
+          "https://olivemountschool.com/our-team/?school_id="
+        ]
+      },
+      {
+        "hash": "cf165f3fcb79ef52",
+        "urls": [
+          "https://olivemountschool.com/vision-mission/",
+          "https://olivemountschool.com/vision-mission/?school_id="
+        ]
+      },
+      {
+        "hash": "7179c9c957e678e0",
+        "urls": [
+          "https://olivemountschool.com/principal-message/",
+          "https://olivemountschool.com/principal-message/?school_id="
+        ]
+      },
+      {
+        "hash": "2216b2c4014e1c0e",
+        "urls": [
+          "https://olivemountschool.com/awards-achievement/",
+          "https://olivemountschool.com/awards-achievement/?school_id="
+        ]
+      },
+      {
+        "hash": "133ad7ff5656f18e",
+        "urls": [
+          "https://olivemountschool.com/curriculum-and-activities-2/",
+          "https://olivemountschool.com/curriculum-and-activities-2/?school_id="
+        ]
+      },
+      {
+        "hash": "298ab0d7b8d9ad79",
+        "urls": [
+          "https://olivemountschool.com/faculty/",
+          "https://olivemountschool.com/faculty/?school_id="
+        ]
+      },
+      {
+        "hash": "4c23e967238eebb8",
+        "urls": [
+          "https://olivemountschool.com/facilities/",
+          "https://olivemountschool.com/facilities/?school_id="
+        ]
+      },
+      {
+        "hash": "74644745d7f6a228",
+        "urls": [
+          "https://olivemountschool.com/admission-procedure/",
+          "https://olivemountschool.com/admission-procedure/?school_id="
+        ]
+      },
+      {
+        "hash": "c89d2eb5abbe4b9b",
+        "urls": [
+          "https://olivemountschool.com/admission-enquiry/",
+          "https://olivemountschool.com/admission-enquiry/?school_id="
+        ]
+      },
+      {
+        "hash": "8e5949712b5bf880",
+        "urls": [
+          "https://olivemountschool.com/gallery/",
+          "https://olivemountschool.com/gallery/?school_id="
+        ]
+      },
+      {
+        "hash": "d142a2fe2e882b85",
+        "urls": [
+          "https://olivemountschool.com/careers/",
+          "https://olivemountschool.com/careers/?school_id="
+        ]
+      },
+      {
+        "hash": "d084201f174fc208",
+        "urls": [
+          "https://olivemountschool.com/news-events/",
+          "https://olivemountschool.com/news-events/?school_id="
+        ]
+      },
+      {
+        "hash": "26f8845fceb7a764",
+        "urls": [
+          "https://olivemountschool.com/transfer-certificate/",
+          "https://olivemountschool.com/transfer-certificate/?school_id="
+        ]
+      },
+      {
+        "hash": "bd298f86d3eb5481",
+        "urls": [
+          "https://olivemountschool.com/public-disclosure/",
+          "https://olivemountschool.com/public-disclosure/?school_id="
+        ]
+      },
+      {
+        "hash": "67a8c21d97ec97f0",
+        "urls": [
+          "https://olivemountschool.com/frequently-asked-q/",
+          "https://olivemountschool.com/frequently-asked-q/?school_id="
+        ]
+      },
+      {
+        "hash": "88a00bbf255f0a4f",
+        "urls": [
+          "https://olivemountschool.com/landing-page/",
+          "https://olivemountschool.com/landing-page/?school_id="
+        ]
+      }
+    ],
+    "pagesSample": [
+      {
+        "url": "https://olivemountschool.com/",
+        "title": "Olivemount-School",
+        "description": "",
+        "h1": [
+          "Rooted in Values, Growing with Excellence",
+          "Empowering Young Minds at Olivemount School Attapur"
+        ],
+        "textLen": 6711,
+        "imgCount": 102,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/hello-world/",
+        "title": "Hello world! – Olivemount-School",
+        "description": "",
+        "h1": [
+          "Hello world!"
+        ],
+        "textLen": 1885,
+        "imgCount": 16,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/curriculum/",
+        "title": "Curriculum – Olivemount-School",
+        "description": "",
+        "h1": [
+          "Curriculum"
+        ],
+        "textLen": 1276,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/admissions/",
+        "title": "Admissions – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 4923,
+        "imgCount": 16,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/contact/",
+        "title": "Contact – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1714,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/about-us/",
+        "title": "About Us – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1265,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/franchise/",
+        "title": "Franchise – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1265,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/center-locator/",
+        "title": "Center Locator – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1265,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/home/",
+        "title": "Home – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 5178,
+        "imgCount": 88,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/our-story/",
+        "title": "Our Story – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 2854,
+        "imgCount": 17,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/our-team/",
+        "title": "Our Team – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 3409,
+        "imgCount": 34,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/vision-mission/",
+        "title": "Vision & Mission – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 2369,
+        "imgCount": 20,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/principal-message/",
+        "title": "Principal Message – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 3233,
+        "imgCount": 18,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/awards-achievement/",
+        "title": "Awards & Achievement – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 7354,
+        "imgCount": 96,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/curriculum-and-activities-2/",
+        "title": "Curriculum and Activities – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 6620,
+        "imgCount": 26,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/faculty/",
+        "title": "Faculty – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1646,
+        "imgCount": 78,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/facilities/",
+        "title": "Facilities – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 3973,
+        "imgCount": 37,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/admission-procedure/",
+        "title": "Admission Procedure – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 2516,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/admission-enquiry/",
+        "title": "Admission Enquiry – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1721,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/gallery/",
+        "title": "Gallery – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 2037,
+        "imgCount": 74,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/careers/",
+        "title": "Careers – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1273,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/news-events/",
+        "title": "News & Events – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 3444,
+        "imgCount": 38,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/transfer-certificate/",
+        "title": "Transfer Certificate – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1286,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/public-disclosure/",
+        "title": "Public Disclosure – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1283,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/frequently-asked-q/",
+        "title": "Frequently Asked Q – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1292,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/landing-page/",
+        "title": "Landing Page – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 5264,
+        "imgCount": 25,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/privacy-policy/",
+        "title": "Privacy-Policy – Olivemount-School",
+        "description": "",
+        "h1": [
+          "Your Privacy Matters"
+        ],
+        "textLen": 2717,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/thank-you/",
+        "title": "thank you – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1308,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/home-2/",
+        "title": "home 2 – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1265,
+        "imgCount": 47,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/category/uncategorized/",
+        "title": "Uncategorized – Olivemount-School",
+        "description": "",
+        "h1": [
+          "Uncategorized"
+        ],
+        "textLen": 1424,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/author/oliveadmin/",
+        "title": "oliveadmin – Olivemount-School",
+        "description": "",
+        "h1": [
+          "Author name: oliveadmin"
+        ],
+        "textLen": 1434,
+        "imgCount": 16,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/?school_id=",
+        "title": "Olivemount-School",
+        "description": "",
+        "h1": [
+          "Rooted in Values, Growing with Excellence",
+          "Empowering Young Minds at Olivemount School Attapur"
+        ],
+        "textLen": 6711,
+        "imgCount": 102,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/hello-world/?replytocom=1",
+        "title": "Hello world! – Olivemount-School",
+        "description": "",
+        "h1": [
+          "Hello world!"
+        ],
+        "textLen": 1908,
+        "imgCount": 16,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/hello-world/?school_id=",
+        "title": "Hello world! – Olivemount-School",
+        "description": "",
+        "h1": [
+          "Hello world!"
+        ],
+        "textLen": 1885,
+        "imgCount": 16,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/curriculum/?school_id=",
+        "title": "Curriculum – Olivemount-School",
+        "description": "",
+        "h1": [
+          "Curriculum"
+        ],
+        "textLen": 1276,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/admissions/?school_id=",
+        "title": "Admissions – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 4923,
+        "imgCount": 16,
+        "docCount": 0
+      },
+      {
+        "url": "http://www.olivemountschool.com/",
+        "title": "Olivemount-School",
+        "description": "",
+        "h1": [
+          "Rooted in Values, Growing with Excellence",
+          "Empowering Young Minds at Olivemount School Attapur"
+        ],
+        "textLen": 6711,
+        "imgCount": 102,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/contact/?school_id=",
+        "title": "Contact – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1714,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/about-us/?school_id=",
+        "title": "About Us – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1265,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/franchise/?school_id=",
+        "title": "Franchise – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1265,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/center-locator/?school_id=",
+        "title": "Center Locator – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1265,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/home/?school_id=",
+        "title": "Home – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 5178,
+        "imgCount": 88,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/our-story/?school_id=",
+        "title": "Our Story – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 2854,
+        "imgCount": 17,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/our-team/?school_id=",
+        "title": "Our Team – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 3409,
+        "imgCount": 34,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/vision-mission/?school_id=",
+        "title": "Vision & Mission – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 2369,
+        "imgCount": 20,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/principal-message/?school_id=",
+        "title": "Principal Message – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 3233,
+        "imgCount": 18,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/awards-achievement/?school_id=",
+        "title": "Awards & Achievement – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 7354,
+        "imgCount": 96,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/curriculum-and-activities-2/?school_id=",
+        "title": "Curriculum and Activities – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 6620,
+        "imgCount": 26,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/faculty/?school_id=",
+        "title": "Faculty – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1646,
+        "imgCount": 78,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/facilities/?school_id=",
+        "title": "Facilities – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 3973,
+        "imgCount": 37,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/admission-procedure/?school_id=",
+        "title": "Admission Procedure – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 2516,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/admission-enquiry/?school_id=",
+        "title": "Admission Enquiry – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1721,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/gallery/page/2/",
+        "title": "Gallery – Page 2 – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 2039,
+        "imgCount": 73,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/gallery/?school_id=",
+        "title": "Gallery – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 2037,
+        "imgCount": 74,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/careers/?school_id=",
+        "title": "Careers – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1273,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/news-events/?school_id=",
+        "title": "News & Events – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 3444,
+        "imgCount": 38,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/transfer-certificate/?school_id=",
+        "title": "Transfer Certificate – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1286,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/public-disclosure/?school_id=",
+        "title": "Public Disclosure – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1283,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/frequently-asked-q/?school_id=",
+        "title": "Frequently Asked Q – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 1292,
+        "imgCount": 14,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.com/landing-page/?school_id=",
+        "title": "Landing Page – Olivemount-School",
+        "description": "",
+        "h1": [],
+        "textLen": 5264,
+        "imgCount": 25,
+        "docCount": 0
+      }
+    ]
+  },
+  "olivemountschool_in": {
+    "rootUrl": "https://olivemountschool.in/",
+    "totalCrawled": 3,
+    "okPagesCount": 3,
+    "brokenPages": [],
+    "phones": [
+      "+91 97778 57778",
+      "04029887778"
+    ],
+    "emails": [
+      "you@example.com",
+      "info@olivemountglobalschool.com"
+    ],
+    "docs": [
+      "https://olivemountschool.in/docs/mandatory-disclosure.pdf",
+      "https://olivemountschool.in/docs/society-registration.pdf",
+      "https://olivemountschool.in/docs/noc.pdf",
+      "https://olivemountschool.in/docs/recognition-certificate.pdf",
+      "https://olivemountschool.in/docs/building.pdf",
+      "https://olivemountschool.in/docs/fire-noc.pdf",
+      "https://olivemountschool.in/docs/self.pdf",
+      "https://olivemountschool.in/docs/water-certificate.pdf",
+      "https://olivemountschool.in/docs/sanitary-certificate.pdf",
+      "https://olivemountschool.in/docs/land-certificate.pdf",
+      "https://olivemountschool.in/docs/built-up-area.pdf",
+      "https://olivemountschool.in/docs/lease-deed.pdf",
+      "https://olivemountschool.in/docs/fee-structure.pdf",
+      "https://olivemountschool.in/docs/academic-calendar.pdf",
+      "https://olivemountschool.in/docs/smc.pdf",
+      "https://olivemountschool.in/docs/pta.pdf"
+    ],
+    "downloadedDocs": [
+      {
+        "url": "https://olivemountschool.in/docs/mandatory-disclosure.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/mandatory-disclosure_4af14b37.pdf",
+        "bytes": 121798
+      },
+      {
+        "url": "https://olivemountschool.in/docs/society-registration.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/society-registration_5a851a87.pdf",
+        "bytes": 9157830
+      },
+      {
+        "url": "https://olivemountschool.in/docs/noc.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/noc_0064004c.pdf",
+        "bytes": 1287979
+      },
+      {
+        "url": "https://olivemountschool.in/docs/recognition-certificate.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/recognition-certificate_2b863ec9.pdf",
+        "bytes": 5400251
+      },
+      {
+        "url": "https://olivemountschool.in/docs/building.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/building_55d3e4a4.pdf",
+        "bytes": 1182337
+      },
+      {
+        "url": "https://olivemountschool.in/docs/fire-noc.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/fire-noc_e25e4727.pdf",
+        "bytes": 19030237
+      },
+      {
+        "url": "https://olivemountschool.in/docs/self.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/self_0125230f.pdf",
+        "bytes": 1356482
+      },
+      {
+        "url": "https://olivemountschool.in/docs/water-certificate.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/water-certificate_b0b93a1c.pdf",
+        "bytes": 2457504
+      },
+      {
+        "url": "https://olivemountschool.in/docs/sanitary-certificate.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/sanitary-certificate_c6893d95.pdf",
+        "bytes": 1333890
+      },
+      {
+        "url": "https://olivemountschool.in/docs/land-certificate.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/land-certificate_c0553e99.pdf",
+        "bytes": 1314277
+      },
+      {
+        "url": "https://olivemountschool.in/docs/built-up-area.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/built-up-area_ee8e5d65.pdf",
+        "bytes": 2003769
+      },
+      {
+        "url": "https://olivemountschool.in/docs/lease-deed.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/lease-deed_0f800901.pdf",
+        "bytes": 16267450
+      },
+      {
+        "url": "https://olivemountschool.in/docs/fee-structure.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/fee-structure_5e82b612.pdf",
+        "bytes": 1140178
+      },
+      {
+        "url": "https://olivemountschool.in/docs/academic-calendar.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/academic-calendar_c5a03956.pdf",
+        "bytes": 6132234
+      },
+      {
+        "url": "https://olivemountschool.in/docs/smc.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/smc_f0d5a04d.pdf",
+        "bytes": 1268368
+      },
+      {
+        "url": "https://olivemountschool.in/docs/pta.pdf",
+        "localPath": "/media/migrated/olivemountschool_in/docs/pta_d3a1f234.pdf",
+        "bytes": 1269932
+      }
+    ],
+    "failedMedia": [],
+    "duplicateTextGroups": [
+      {
+        "hash": "0c111c681a27f365",
+        "urls": [
+          "https://olivemountschool.in/",
+          "https://olivemountschool.in/index.html"
+        ]
+      }
+    ],
+    "pagesSample": [
+      {
+        "url": "https://olivemountschool.in/",
+        "title": "OLIVEMOUNT SCHOOL | Building Bright Minds",
+        "description": "OLIVEMOUNT SCHOOL – quality education that empowers students with knowledge, values and skills.",
+        "h1": [
+          "Building Bright Minds, a Better Tomorrow"
+        ],
+        "textLen": 5211,
+        "imgCount": 13,
+        "docCount": 0
+      },
+      {
+        "url": "https://olivemountschool.in/mandatory-disclosure.html",
+        "title": "Mandatory Disclosure | OLIVEMOUNT SCHOOL",
+        "description": "OLIVEMOUNT SCHOOL – quality education that empowers students with knowledge, values and skills.",
+        "h1": [
+          "Mandatory Public Disclosure"
+        ],
+        "textLen": 2537,
+        "imgCount": 1,
+        "docCount": 16
+      },
+      {
+        "url": "https://olivemountschool.in/index.html",
+        "title": "OLIVEMOUNT SCHOOL | Building Bright Minds",
+        "description": "OLIVEMOUNT SCHOOL – quality education that empowers students with knowledge, values and skills.",
+        "h1": [
+          "Building Bright Minds, a Better Tomorrow"
+        ],
+        "textLen": 5211,
+        "imgCount": 13,
+        "docCount": 0
+      }
+    ]
+  }
+}
