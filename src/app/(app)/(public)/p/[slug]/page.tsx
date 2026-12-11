@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -5,6 +6,29 @@ import { PageHero } from '@/components/public/PageHero';
 import { readDb } from '@/lib/db/store';
 
 export const dynamic = 'force-dynamic';
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const db = readDb();
+  const page = db.cmsPages.find((p) => p.slug === `/p/${slug}` && p.status === 'published');
+  if (!page) {
+    return { title: 'Page Not Found' };
+  }
+
+  return {
+    title: page.title,
+    description: page.metaDescription || `${page.title} — ${db.settings.schoolName}, Attapur, Hyderabad.`,
+    alternates: { canonical: page.slug },
+    openGraph: {
+      title: `${page.title} | ${db.settings.schoolName}`,
+      description: page.metaDescription || `${page.title} — ${db.settings.schoolName}, Attapur, Hyderabad.`,
+    },
+  };
+}
 
 export default async function DynamicCmsPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;

@@ -45,5 +45,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
+  for (const page of db.cmsPages.filter((p) => p.status === 'published' && p.slug.startsWith('/p/'))) {
+    entries.push({
+      url: `${baseUrl}${page.slug}`,
+      lastModified: new Date(page.updatedAt || Date.now()),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    });
+  }
+
   return entries;
 }

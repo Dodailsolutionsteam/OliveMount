@@ -174,10 +174,15 @@ export default function HomePage() {
           '@context': 'https://schema.org',
           '@type': ['EducationalOrganization', 'School'],
           name: settings.schoolName,
+          description:
+            settings.seoDescription ||
+            'Olivemount Global School (CBSE Affiliation No. 3630314) in Nalanda Nagar, Attapur, Hyderabad. Nursery to Class XII holistic education.',
           url: process.env.NEXT_PUBLIC_APP_URL || 'https://www.olivemountglobalschool.com',
           logo: settings.logoUrl,
+          image: SCHOOL_ASSETS.heroCampus,
           telephone: settings.primaryPhone,
           email: settings.email,
+          areaServed: ['Attapur', 'Hyderguda', 'Rajendranagar', 'Mehdipatnam', 'Hyderabad'],
           address: {
             '@type': 'PostalAddress',
             streetAddress: 'Street No. 15, Nalanda Nagar, Hyderguda, Attapur',
@@ -190,6 +195,15 @@ export default function HomePage() {
             'https://www.olivemountglobalschool.com/',
             'https://olivemountschool.com/',
           ],
+        }}
+      />
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: settings.schoolName,
+          url: process.env.NEXT_PUBLIC_APP_URL || 'https://www.olivemountglobalschool.com',
+          inLanguage: 'en-IN',
         }}
       />
 

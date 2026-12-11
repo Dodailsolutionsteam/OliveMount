@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -6,6 +7,39 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { readDb } from '@/lib/db/store';
 
 export const dynamic = 'force-dynamic';
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const { blogs, settings } = readDb();
+  const post = blogs.find((b) => b.slug === slug);
+  if (!post) {
+    return { title: 'News & Events' };
+  }
+
+  return {
+    title: post.title,
+    description: post.excerpt,
+    alternates: { canonical: `/news-events/${post.slug}` },
+    openGraph: {
+      type: 'article',
+      title: `${post.title} | ${settings.schoolName}`,
+      description: post.excerpt,
+      publishedTime: post.publishedAt,
+      authors: [post.author],
+      images: post.featuredImage ? [post.featuredImage] : undefined,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: post.title,
+      description: post.excerpt,
+      images: post.featuredImage ? [post.featuredImage] : undefined,
+    },
+  };
+}
 
 export default async function NewsDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -20,8 +54,15 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
           '@context': 'https://schema.org',
           '@type': 'Article',
           headline: post.title,
+          description: post.excerpt,
+          image: post.featuredImage,
           datePublished: post.publishedAt,
           author: { '@type': 'Organization', name: post.author },
+          publisher: {
+            '@type': 'EducationalOrganization',
+            name: 'Olivemount Global School',
+          },
+          mainEntityOfPage: `/news-events/${post.slug}`,
         }}
       />
       <PageHero

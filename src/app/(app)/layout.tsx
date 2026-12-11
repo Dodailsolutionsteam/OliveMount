@@ -15,12 +15,30 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     metadataBase: new URL(siteUrl),
+    alternates: {
+      canonical: '/',
+    },
     title: {
       default: title,
       template: `%s | ${settings.schoolName}, Attapur`,
     },
     description,
     keywords: settings.seoKeywords,
+    authors: [{ name: settings.schoolName, url: siteUrl }],
+    creator: settings.schoolName,
+    publisher: settings.schoolName,
+    category: 'Education',
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+        'max-video-preview': -1,
+      },
+    },
     manifest: '/manifest.webmanifest',
     verification: settings.googleSearchConsoleId
       ? { google: settings.googleSearchConsoleId }
