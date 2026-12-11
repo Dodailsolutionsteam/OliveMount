@@ -113,7 +113,9 @@ export interface DatabaseState {
 }
 
 function getDbFilePath(): string {
-  return process.env.RUNTIME_DB_PATH || path.join(process.cwd(), 'data', 'runtime-db.json');
+  if (process.env.RUNTIME_DB_PATH) return process.env.RUNTIME_DB_PATH;
+  if (process.env.VERCEL) return path.join('/tmp', 'olivemount-runtime-db.json');
+  return path.join(process.cwd(), 'data', 'runtime-db.json');
 }
 
 export function createSeedState(): DatabaseState {
@@ -731,7 +733,9 @@ export function readDb(): DatabaseState {
       if (stat.mtimeMs === cachedMtimeMs) {
         return cachedState;
       }
-    } catch {}
+    } catch {
+      return cachedState;
+    }
   }
   try {
     if (fs.existsSync(filePath)) {
@@ -797,13 +801,15 @@ export function readDb(): DatabaseState {
 
 export function writeDb(state: DatabaseState): void {
   const filePath = getDbFilePath();
-  fs.mkdirSync(path.dirname(filePath), { recursive: true });
-  fs.writeFileSync(filePath, JSON.stringify(state, null, 2), 'utf8');
   cachedState = state;
   cachedFilePath = filePath;
   try {
+    fs.mkdirSync(path.dirname(filePath), { recursive: true });
+    fs.writeFileSync(filePath, JSON.stringify(state, null, 2), 'utf8');
     cachedMtimeMs = fs.statSync(filePath).mtimeMs;
-  } catch {}
+  } catch (err) {
+    console.warn('writeDb: failed to persist database file, using in-memory cache', err);
+  }
 }
 
 export function resetDbCache(): void {
