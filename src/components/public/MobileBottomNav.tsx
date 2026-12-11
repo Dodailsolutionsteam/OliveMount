@@ -101,7 +101,7 @@ export function MobileBottomNav({ settings }: { settings: GlobalSettings }) {
       {/* Slide-up Native Bottom Sheet / Responsive Popover for "Menu" */}
       <AnimatePresence>
         {moreOpen && (
-          <div className="fixed inset-0 z-50">
+          <div className="fixed inset-0 z-50 lg:hidden">
             <motion.button
               type="button"
               aria-label="Close menu sheet"
@@ -196,10 +196,10 @@ export function MobileBottomNav({ settings }: { settings: GlobalSettings }) {
         )}
       </AnimatePresence>
 
-      {/* 100% Responsive Bottom Tab Bar (Full-width on mobile, Floating Dock on tablet & desktop) */}
+      {/* Responsive Bottom Tab Bar (Mobile & Tablet only; hidden on Desktop lg+) */}
       <nav
         aria-label="Mobile Bottom Navigation"
-        className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200/80 bg-white/95 pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_30px_rgba(13,50,109,0.08)] backdrop-blur-lg transition-all sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:w-[min(92vw,600px)] sm:-translate-x-1/2 sm:rounded-2xl sm:border sm:pb-0 sm:shadow-[0_12px_40px_rgba(13,50,109,0.14)] lg:w-[min(90vw,640px)]"
+        className="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200/80 bg-white/95 pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_30px_rgba(13,50,109,0.08)] backdrop-blur-lg transition-all sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:w-[min(92vw,600px)] sm:-translate-x-1/2 sm:rounded-2xl sm:border sm:pb-0 sm:shadow-[0_12px_40px_rgba(13,50,109,0.14)] lg:hidden"
       >
         <div className="mx-auto grid h-[68px] w-full grid-cols-5 items-center px-1.5 sm:h-16 sm:px-3">
           {tabs.map((tab) => {

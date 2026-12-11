@@ -14,7 +14,7 @@ export default function PublicLayout({ children }: { children: React.ReactNode }
     .map((m) => ({ label: m.title, href: m.url! }));
 
   return (
-    <div className="flex min-h-screen flex-col pb-16 sm:pb-24">
+    <div className="flex min-h-screen flex-col pb-16 sm:pb-24 lg:pb-0">
       <ScrollProgressBar />
       <SiteHeader settings={db.settings} dynamicMenu={dynamicMenu} />
       <main className="flex-1">{children}</main>
