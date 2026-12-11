@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { BookPlus, CheckSquare, ClipboardList, Download } from 'lucide-react';
 import { AttendanceRecord, ExamMark, HomeworkItem, ParentRequest, Student } from '@/lib/types';
+import { LiveChatTakeoverPanel } from './LiveChatTakeoverPanel';
 
 interface TeacherData {
   assignedSections: { className: string; sectionName: string }[];
@@ -270,6 +271,8 @@ export function TeacherWorkspace() {
           <button type="submit" className="rounded-full bg-[#F97316] px-5 py-2 text-xs font-bold text-white">Save Marks</button>
         </form>
       </div>
+
+      <LiveChatTakeoverPanel />
     </div>
   );
 }

@@ -15,6 +15,7 @@ import {
   X,
 } from 'lucide-react';
 import { CampusVisit, Lead, LeadActivity, PipelineStage, SessionUser } from '@/lib/types';
+import { LiveChatTakeoverPanel } from '@/components/portal/LiveChatTakeoverPanel';
 
 interface AnalyticsData {
   totalEnquiries: number;
@@ -32,7 +33,7 @@ interface AnalyticsData {
 }
 
 export function CrmWorkspace({ user }: { user: SessionUser }) {
-  const [tab, setTab] = useState<'kanban' | 'list' | 'visits' | 'analytics'>('kanban');
+  const [tab, setTab] = useState<'kanban' | 'list' | 'visits' | 'chats' | 'analytics'>('kanban');
   const [leads, setLeads] = useState<Lead[]>([]);
   const [stages, setStages] = useState<PipelineStage[]>([]);
   const [activities, setActivities] = useState<LeadActivity[]>([]);
@@ -184,6 +185,7 @@ export function CrmWorkspace({ user }: { user: SessionUser }) {
             { id: 'kanban', label: '16-Stage Kanban' },
             { id: 'list', label: 'Lead Queue' },
             { id: 'visits', label: `Campus Visits (${visits.length})` },
+            { id: 'chats', label: 'Live Chats & Takeover' },
             { id: 'analytics', label: 'Analytics' },
           ].map((t) => (
             <button
@@ -479,6 +481,8 @@ export function CrmWorkspace({ user }: { user: SessionUser }) {
           </div>
         </div>
       )}
+
+      {tab === 'chats' && <LiveChatTakeoverPanel />}
 
       {/* LEAD DETAIL DRAWER */}
       {selectedLead && (

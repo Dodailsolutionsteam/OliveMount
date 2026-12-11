@@ -44,6 +44,7 @@ import { ADMIN_MODULE_DEFS } from '@/lib/cms/admin-modules';
 import { SCHOOL_ASSETS } from '@/lib/data/verified-school-data';
 import { AdminModulesPanel } from './AdminModulesPanel';
 import { CmsStudio } from './CmsStudio';
+import { LiveChatTakeoverPanel } from './LiveChatTakeoverPanel';
 import {
   AuditLog,
   BlogPost,
@@ -995,6 +996,10 @@ export function AdminWorkspace({ user }: { user: SessionUser }) {
                     </div>
                   ))}
                 </div>
+              </div>
+
+              <div className="lg:col-span-2">
+                <LiveChatTakeoverPanel />
               </div>
             </div>
           )}

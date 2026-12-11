@@ -428,3 +428,31 @@ export interface GlobalSettings {
   remoteClassProvider?: 'Google Meet' | 'Zoom' | 'Microsoft Teams' | 'MyClassroom Live';
   remoteClassDefaultUrl?: string;
 }
+
+export interface ChatSessionMessage {
+  id: string;
+  sender: 'parent' | 'bot' | 'staff';
+  senderName: string;
+  content: string;
+  sources?: { title: string; href: string }[];
+  createdAt: string;
+}
+
+export interface ChatSession {
+  id: string;
+  channel: 'rag_chat' | 'whatsapp';
+  status: 'bot' | 'human_takeover' | 'closed';
+  parentName?: string;
+  studentName?: string;
+  phone?: string;
+  email?: string;
+  interestedGrade?: string;
+  leadId?: string;
+  leadCode?: string;
+  assignedStaffId?: string;
+  assignedStaffName?: string;
+  assignedStaffRole?: string;
+  messages: ChatSessionMessage[];
+  createdAt: string;
+  updatedAt: string;
+}

@@ -1,6 +1,7 @@
 import { readDb } from '@/lib/db/store';
 import { MobileBottomNav } from '@/components/public/MobileBottomNav';
 import { ScrollProgressBar } from '@/components/public/MotionPrimitives';
+import { ParentAssistantWidget } from '@/components/public/ParentAssistantWidget';
 import { SiteFooter } from '@/components/public/SiteFooter';
 import { SiteHeader } from '@/components/public/SiteHeader';
 
@@ -20,6 +21,10 @@ export default function PublicLayout({ children }: { children: React.ReactNode }
       <main className="flex-1">{children}</main>
       <SiteFooter settings={db.settings} />
       <MobileBottomNav settings={db.settings} />
+      <ParentAssistantWidget
+        whatsappNumber={db.settings.whatsappNumber}
+        schoolName={db.settings.schoolName}
+      />
     </div>
   );
 }

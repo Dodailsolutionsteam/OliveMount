@@ -7,6 +7,7 @@ import {
   BlogPost,
   Campus,
   CampusVisit,
+  ChatSession,
   CmsPage,
   DiscrepancyItem,
   ExamMark,
@@ -109,6 +110,7 @@ export interface DatabaseState {
   transferCertificates: TransferCertificateRecord[];
   migrationJobs: MigrationSyncJob[];
   adminModules: Record<string, AdminModuleItem[]>;
+  chatSessions?: ChatSession[];
   passwordResets?: PasswordResetToken[];
 }
 
@@ -717,6 +719,7 @@ export function createSeedState(): DatabaseState {
       },
     ],
     adminModules: createInitialAdminModules(),
+    chatSessions: [],
     passwordResets: [],
   };
 }
@@ -784,6 +787,10 @@ export function readDb(): DatabaseState {
             changed = true;
           }
         }
+      }
+      if (!parsed.chatSessions) {
+        parsed.chatSessions = [];
+        changed = true;
       }
       if (changed) writeDb(parsed);
       cachedState = parsed;
